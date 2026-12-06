@@ -1,1 +1,1 @@
-# solos-kids
+# solis-kids
